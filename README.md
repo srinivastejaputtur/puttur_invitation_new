@@ -1,1 +1,1 @@
-Add your photo as assets/images/couple.jpg and deploy to Vercel.
+Add your image as assets/images/couple.jpg and deploy to Vercel
