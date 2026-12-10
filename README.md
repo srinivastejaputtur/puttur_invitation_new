@@ -1,0 +1,1 @@
+Add your photo as assets/images/couple.jpg and deploy to Vercel.
